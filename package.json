@@ -1,0 +1,24 @@
+{
+  "name": "01tx-tools",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=24" },
+  "workspaces": ["packages/*", "app"],
+  "scripts": {
+    "build": "tsc -b packages/fix-core && npm run build -w app",
+    "dev": "tsc -b packages/fix-core && npm run dev -w app",
+    "typecheck": "tsc -b packages/fix-core && tsc -p app --noEmit",
+    "test": "vitest run packages",
+    "test:e2e": "npm run build && playwright test",
+    "dictionaries": "node tools/build-dictionaries.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24",
+    "fast-check": "^5.0.1",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

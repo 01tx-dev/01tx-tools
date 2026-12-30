@@ -1,0 +1,7 @@
+01TX tools
+Copyright 2026 01TX
+
+This product includes software developed by quickfixengine.org
+(http://www.quickfixengine.org/). The files in third_party/quickfix-spec and
+packages/fix-core/dictionaries are covered by the QuickFIX Software License,
+reproduced in third_party/quickfix-spec/LICENSE.
